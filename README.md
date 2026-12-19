@@ -2,7 +2,7 @@
 
 🌱 **About Me**  
 - 🧑‍💻 Bug hunter, cyber security activist and tool developer.  
-- 🔭 Currently studying mathemaics at school.    
+- 🔭 Studying Electrical Engineering at Sharif University of Technology.    
 
 
 💻 **Tech Stack**  

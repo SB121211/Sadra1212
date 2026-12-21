@@ -6,7 +6,7 @@
 
 
 💻 **Tech Stack**  
-- **Languages**: C++ , Python , HTML , CSS
+- **Languages**: C++ , Python
 
 Check out my articles and socials from the links below:
 - Medium: https://medium.com/@sb12121111
